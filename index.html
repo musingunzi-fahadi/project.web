@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Musinguzi Fahad</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+    }
+    .container {
+      border: 3px solid black;
+      padding: 15px;
+      width: 500px;
+      margin-bottom: 30px;
+    }
+    .profile-header {
+      text-align: center;
+    }
+    .profile-info {
+      display: flex;
+      align-items: center;
+    }
+    .profile-photo {
+      border: 2px solid black;
+      border-radius: 90%;
+      width: 120px;
+      height: 180px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      overflow: hidden;
+    }
+    .profile-photo img {
+      width: 100%;
+      height: 90%;
+      object-fit: cover;
+    }
+    .profile-links {
+      margin-left: 20px;
+      display: flex;
+      flex-grow: 10;
+      justify-content: space-around;
+    }
+    .schools-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 11px;
+    }
+    .school-item {
+      border: 2px solid black;
+      padding: 20px;
+      text-align: center;
+    }
+    .work-experience {
+      display: flex;
+      flex-direction: column;
+    }
+    .work-item {
+      margin-top: 5px;
+    }
+    .submit-button {
+      text-align: center;
+      margin-top: 20px;
+    }
+    .container:nth-child(1) {
+      background-color: lightyellow;
+    }
+    .container:nth-child(2) {
+      background-color: lightyellow;
+    }
+    .container:nth-child(3) {
+      background-color: lightyellow;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h4 class="profile-header"> Musinguzi Fahad- BLIS Student at COCIS</h4>
+    <h4 class="profile-header">student number -2300712205</h4>
+    <h4 class="profile-header"> Registration number-23/U/12205/PS</h4>
+    <div class="profile-info">
+      <div class="profile-photo">
+        <img src="fahadi.jpg" alt="Passport Photo">
+      </div>
+      <div class="profile-links">
+       <span>Schools</span>
+        <span>|</span>
+        <span>Hobbies</span>
+        <span>|</span>
+        <span>Work Experience</span>
+      </div>
+    </div>
+  </div>
+  <div class="container">
+    <h3 style="text-align: center;">Schools Attended Schools</h3>
+    <div class="schools-grid">
+      <div class="school-item">2015<br>Buddo Primary School</div>
+      <div class="school-item">2019<br>King's College Buddo Secondary School (O'level)</div>
+      <div class="school-item">2021<br>Watoto Vocational Institute</div>
+      <div class="school-item">2022<br>King's College Buddo Secondary School (A'level)</div>
+      <div class="school-item">2025<br>Makerere University</div>
+      <div class="school-item">Year<br>.....</div>
+    </div>
+  </div>
+  <div class="container">
+    <h3 style="text-align: center;">Work Experience</h3>
+    <div class="work-experience">
+      <div>2025<br>Intern at Makerere University</div>
+      <div class="work-item">2025<br>Volunteer at Makerere COCIS Library in 2025</div>
+      <div class="work-item">2025<br>Project Leader at Makerere University Project </div>
+      <div class="work-item">2025<br>Senior Records Officer</div>
+    </div>
+  </div>
+</body>
